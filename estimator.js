@@ -1,0 +1,1 @@
+function calculateDoor(height, width, price) { let area = height width / 144; return Total cost: R + (area price).toFixed(2); }
